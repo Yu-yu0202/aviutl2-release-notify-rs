@@ -1,7 +1,7 @@
-ARG RUST_VERSION=1.97
+ARG RUST_VERSION=1.100
 ARG APP_NAME=aviutl2-release-notify-rs
 
-FROM rust:1.97-alpine AS build
+FROM rust:1.100-alpine AS build
 ARG APP_NAME
 WORKDIR /app
 
