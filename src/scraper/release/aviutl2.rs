@@ -34,7 +34,7 @@ impl AviUtl2ReleaseInfo {
             .nth(0)
             .ok_or_else(|| anyhow!("Failed to find information table"))?;
 
-        let information_selector = Selector::parse("tbody > tr > td > b > font")
+        let information_selector = Selector::parse("tbody > tr > td > details > summary > b > font")
             .map_err(|e| anyhow!("Failed to parse selector: {}", e))?;
 
         let information = information_table
